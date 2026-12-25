@@ -15,6 +15,7 @@ Tools using BirdLife Schema can add custom fields via the `extensions` map. To a
 | `birdlife` | BirdLife Schema | info@birdlife.tech | Reserved for official extensions |
 | `ebird` | eBird compatibility | — | eBird-specific fields (speciesCode, etc.) |
 | `gbif` | GBIF compatibility | — | GBIF-specific fields |
+| `coverage` | [volunteer-hotspot-finder](https://github.com/birdlife-tools/volunteer-hotspot-finder) | info@birdlife.tech | eBird coverage gaps and country coverage summaries (`coverage.gapType`, `coverage.cellsCoveredPct`, ...) |
 
 ## Extension Key Format
 
